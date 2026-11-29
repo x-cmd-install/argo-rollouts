@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-29 | 3 | 29 | 39 | 2 | 8 | 0 |
-| last60d | 2026-09-29 | 6 | 54 | 66 | 2 | 23 | 0 |
-| 90d | 2026-08-30 | 6 | 89 | 74 | 6 | 28 | 0 |
-| last180d | 2026-06-01 | 9 | 193 | 109 | 25 | 55 | 0 |
-| 360d | 2025-12-03 | 11 | 268 | 132 | 46 | 87 | 0 |
-| last720d | 2024-12-08 | 19 | 491 | 159 | 106 | 170 | 475 |
+| 30d | 2026-10-30 | 3 | 29 | 37 | 2 | 8 | 32 |
+| last60d | 2026-09-30 | 6 | 52 | 60 | 2 | 23 | 53 |
+| 90d | 2026-08-31 | 6 | 86 | 74 | 6 | 28 | 99 |
+| last180d | 2026-06-02 | 9 | 191 | 108 | 25 | 54 | 205 |
+| 360d | 2025-12-04 | 11 | 268 | 132 | 46 | 87 | 262 |
+| last720d | 2024-12-09 | 19 | 490 | 159 | 106 | 169 | 475 |
 
 ## Release assets
 
@@ -94,4 +94,4 @@ Install metadata for argo-rollouts lives in the [x-cmd/install](https://github.c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261128.yml` · 2026-11-28T08:28:58Z._
+_Snapshot: `data/card/261129.yml` · 2026-11-29T07:57:44Z._
