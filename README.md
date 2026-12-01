@@ -14,13 +14,13 @@ x install argo-rollouts
 
 ## Code insight
 
-Total: **335,384** lines of code across **758** files in the top 5 languages.
+Total: **351,819** lines of code across **793** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 164,566 | 8,980 | 15,383 | 404 |
-| Yaml | 121,055 | 320 | 1,962 | 291 |
-| Json | 39,220 | 0 | 1 | 8 |
+| Go | 179,128 | 10,502 | 16,791 | 436 |
+| Yaml | 122,703 | 321 | 1,962 | 294 |
+| Json | 39,369 | 0 | 1 | 8 |
 | TypeScript | 3,716 | 7,467 | 223 | 19 |
 | Tsx | 3,434 | 26 | 336 | 36 |
 
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v1.11.0-rc1` (2026-11-04)
-- **Last commit**: 2026-11-27
+- **Last commit**: 2026-12-01
 - **Assets in release**: 15
 
 ## Popularity
 
-- **Stars**: 3,631 · **Forks**: 1,265 · **Open issues**: 1,545 · **Contributors**: 489
+- **Stars**: 3,632 · **Forks**: 1,265 · **Open issues**: 1,545 · **Contributors**: 491
 
 ## Totals (cumulative)
 
-- **Releases**: 90 · **Merged PRs**: 2210 · **Open PRs**: 202 · **Closed issues**: 1038 · **Open issues**: 507 · **Commits**: 2335
+- **Releases**: 90 · **Merged PRs**: 2219 · **Open PRs**: 194 · **Closed issues**: 1042 · **Open issues**: 503 · **Commits**: 2343
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 3 | 28 | 39 | 2 | 8 | 16 |
-| last60d | 2026-10-01 | 6 | 52 | 63 | 2 | 23 | 50 |
-| 90d | 2026-09-01 | 6 | 82 | 75 | 6 | 27 | 84 |
-| last180d | 2026-06-03 | 9 | 191 | 111 | 25 | 54 | 200 |
-| 360d | 2025-12-05 | 11 | 268 | 135 | 46 | 87 | 262 |
-| last720d | 2024-12-10 | 18 | 489 | 162 | 106 | 169 | 474 |
+| 30d | 2026-11-01 | 3 | 36 | 32 | 2 | 8 | 24 |
+| last60d | 2026-10-02 | 6 | 58 | 56 | 2 | 22 | 58 |
+| 90d | 2026-09-02 | 6 | 89 | 68 | 6 | 27 | 92 |
+| last180d | 2026-06-04 | 9 | 198 | 104 | 25 | 54 | 208 |
+| 360d | 2025-12-06 | 11 | 277 | 127 | 46 | 87 | 270 |
+| last720d | 2024-12-11 | 18 | 498 | 154 | 107 | 166 | 482 |
 
 ## Release assets
 
@@ -94,4 +94,4 @@ Install metadata for argo-rollouts lives in the [x-cmd/install](https://github.c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T08:50:30Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T17:49:23Z._
