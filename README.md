@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v1.11.0-rc1` (2026-11-04)
-- **Last commit**: 2026-12-01
+- **Last commit**: 2026-12-02
 - **Assets in release**: 15
 
 ## Popularity
 
-- **Stars**: 3,632 · **Forks**: 1,265 · **Open issues**: 1,545 · **Contributors**: 491
+- **Stars**: 3,633 · **Forks**: 1,268 · **Open issues**: 1,546 · **Contributors**: 491
 
 ## Totals (cumulative)
 
-- **Releases**: 90 · **Merged PRs**: 2219 · **Open PRs**: 194 · **Closed issues**: 1042 · **Open issues**: 503 · **Commits**: 2343
+- **Releases**: 90 · **Merged PRs**: 2221 · **Open PRs**: 199 · **Closed issues**: 1042 · **Open issues**: 504 · **Commits**: 2345
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 3 | 36 | 32 | 2 | 8 | 24 |
-| last60d | 2026-10-02 | 6 | 58 | 56 | 2 | 22 | 58 |
-| 90d | 2026-09-02 | 6 | 89 | 68 | 6 | 27 | 92 |
-| last180d | 2026-06-04 | 9 | 198 | 104 | 25 | 54 | 208 |
-| 360d | 2025-12-06 | 11 | 277 | 127 | 46 | 87 | 270 |
-| last720d | 2024-12-11 | 18 | 498 | 154 | 107 | 166 | 482 |
+| 30d | 2026-11-02 | 3 | 33 | 35 | 2 | 9 | 26 |
+| last60d | 2026-10-03 | 6 | 60 | 60 | 2 | 23 | 60 |
+| 90d | 2026-09-03 | 6 | 89 | 71 | 6 | 28 | 94 |
+| last180d | 2026-06-05 | 9 | 199 | 109 | 25 | 55 | 210 |
+| 360d | 2025-12-07 | 11 | 279 | 132 | 46 | 88 | 272 |
+| last720d | 2024-12-12 | 18 | 498 | 159 | 107 | 167 | 483 |
 
 ## Release assets
 
@@ -94,4 +94,4 @@ Install metadata for argo-rollouts lives in the [x-cmd/install](https://github.c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261201.yml` · 2026-12-01T17:49:23Z._
+_Snapshot: `data/card/261202.yml` · 2026-12-02T23:08:40Z._
