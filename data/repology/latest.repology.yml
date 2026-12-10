@@ -65,6 +65,17 @@
     - sibi@psibi.in
   licenses:
     - Apache-2.0
+- repo: nix_stable_26_11
+  srcname: argo-rollouts
+  visiblename: argo-rollouts
+  version: 1.10.2
+  origversion: null
+  status: newest
+  summary: Kubernetes Progressive Delivery Controller
+  maintainers:
+    - sibi@psibi.in
+  licenses:
+    - Apache-2.0
 - repo: nix_unstable
   srcname: argo-rollouts
   visiblename: argo-rollouts
