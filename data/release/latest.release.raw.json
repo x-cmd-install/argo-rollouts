@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 504,
       "digest": "sha256:31fb9b6750f08df0a43f104f36d2255cc3b8db703aa49b93b43095c6979895bf",
-      "download_count": 23,
+      "download_count": 57,
       "created_at": "2026-12-09T11:53:40Z",
       "updated_at": "2026-12-09T11:53:40Z",
       "browser_download_url": "https://github.com/argoproj/argo-rollouts/releases/download/v1.11.0/argo-rollouts-checksums.txt"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 39147,
       "digest": "sha256:571ddf79c99411b6e6059299c3ac2727cbce999d29725dd30d9197c55dc3f3a0",
-      "download_count": 15,
+      "download_count": 17,
       "created_at": "2026-12-09T11:54:36Z",
       "updated_at": "2026-12-09T11:54:36Z",
       "browser_download_url": "https://github.com/argoproj/argo-rollouts/releases/download/v1.11.0/argo-rollouts.intoto.jsonl"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 2861,
       "digest": "sha256:19b257f5605f85c240b5bc486eb7e99b836e0e3bdfcc60156b70bc93879f325a",
-      "download_count": 35,
+      "download_count": 40,
       "created_at": "2026-12-09T11:53:40Z",
       "updated_at": "2026-12-09T11:53:40Z",
       "browser_download_url": "https://github.com/argoproj/argo-rollouts/releases/download/v1.11.0/dashboard-install.yaml"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 3060204,
       "digest": "sha256:8ba1b15e22b4d1a38b12893af295fa803a925ac456aac8dda97f7149fdddcffc",
-      "download_count": 1959,
+      "download_count": 3522,
       "created_at": "2026-12-09T11:53:40Z",
       "updated_at": "2026-12-09T11:53:41Z",
       "browser_download_url": "https://github.com/argoproj/argo-rollouts/releases/download/v1.11.0/install.yaml"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 149512384,
       "digest": "sha256:b3ae6b20e854c74c4f28c36f50c749641e1cf8251a72fb643565b01df2170f4d",
-      "download_count": 18,
+      "download_count": 24,
       "created_at": "2026-12-09T11:53:40Z",
       "updated_at": "2026-12-09T11:53:48Z",
       "browser_download_url": "https://github.com/argoproj/argo-rollouts/releases/download/v1.11.0/kubectl-argo-rollouts-darwin-amd64"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 143904498,
       "digest": "sha256:2236936c9ea0fd2137eb904c97ad6756815b25b6f6c13244935fd04179f86df6",
-      "download_count": 35,
+      "download_count": 71,
       "created_at": "2026-12-09T11:53:40Z",
       "updated_at": "2026-12-09T11:53:48Z",
       "browser_download_url": "https://github.com/argoproj/argo-rollouts/releases/download/v1.11.0/kubectl-argo-rollouts-darwin-arm64"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 145171878,
       "digest": "sha256:92df089d553c103842471212928b4f041619f0e6efbe86ebdf3f53298b6f41c6",
-      "download_count": 7591,
+      "download_count": 13783,
       "created_at": "2026-12-09T11:53:40Z",
       "updated_at": "2026-12-09T11:53:48Z",
       "browser_download_url": "https://github.com/argoproj/argo-rollouts/releases/download/v1.11.0/kubectl-argo-rollouts-linux-amd64"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 138460893,
       "digest": "sha256:e8eabd941bf3322368b94421afcfbedd4a1ea54330e242759a5d0ecc60892d7a",
-      "download_count": 486,
+      "download_count": 687,
       "created_at": "2026-12-09T11:53:40Z",
       "updated_at": "2026-12-09T11:53:47Z",
       "browser_download_url": "https://github.com/argoproj/argo-rollouts/releases/download/v1.11.0/kubectl-argo-rollouts-linux-arm64"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 146577920,
       "digest": "sha256:e604aca64cd8b14bfb3ec16aeed0f55818d65db1161bb91caceb3857cd614910",
-      "download_count": 28,
+      "download_count": 36,
       "created_at": "2026-12-09T11:53:40Z",
       "updated_at": "2026-12-09T11:53:47Z",
       "browser_download_url": "https://github.com/argoproj/argo-rollouts/releases/download/v1.11.0/kubectl-argo-rollouts-windows-amd64"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 7651,
       "digest": "sha256:5b7c4b57e77b7b3965cee81ab5b7e5a888ec44aa10d6ee9450cf721478a74957",
-      "download_count": 6,
+      "download_count": 8,
       "created_at": "2026-12-09T11:53:40Z",
       "updated_at": "2026-12-09T11:53:40Z",
       "browser_download_url": "https://github.com/argoproj/argo-rollouts/releases/download/v1.11.0/namespace-install.yaml"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 9644,
       "digest": "sha256:9d5e2517516abf8040f9b9b5fc0f3cecc8a0e576f83b7d265455b328e99cdb81",
-      "download_count": 66,
+      "download_count": 103,
       "created_at": "2026-12-09T11:53:40Z",
       "updated_at": "2026-12-09T11:53:40Z",
       "browser_download_url": "https://github.com/argoproj/argo-rollouts/releases/download/v1.11.0/notifications-install.yaml"
@@ -582,14 +582,14 @@
   "body": "## What's Changed\r\n* fix(controller): honor self-service notification flag in event recorder. Fixes #4865 (cherry-pick #4920 for 1.11) by @argo-cd-cherry-pick-bot[bot] in https://github.com/argoproj/argo-rollouts/pull/5220\r\n* fix(controller): clear canary traffic weights after switching to blueGreen. Fixes #4223 (cherry-pick #5189 for 1.11) by @argo-cd-cherry-pick-bot[bot] in https://github.com/argoproj/argo-rollouts/pull/5238\r\n* ci: run the PR title check on pull_request, not pull_request_target (cherry-pick #5252 for 1.11) by @argo-cd-cherry-pick-bot[bot] in https://github.com/argoproj/argo-rollouts/pull/5254\r\n* fix(deps): bump indirect golang.org/x/net and otel/trace for CVE fixes. Fixes #5249 (cherry-pick #5257 for 1.11) by @argo-cd-cherry-pick-bot[bot] in https://github.com/argoproj/argo-rollouts/pull/5268\r\n* fix(controller): patch ReplicaSet scale and ephemeral metadata instead of Update. Refs #5227 (cherry-pick #5230 for 1.11) by @leoluz in https://github.com/argoproj/argo-rollouts/pull/5276\r\n\r\n\r\n**Full Changelog**: https://github.com/argoproj/argo-rollouts/compare/v1.11.0-rc1...v1.11.0",
   "reactions": {
     "url": "https://api.github.com/repos/argoproj/argo-rollouts/releases/475110766/reactions",
-    "total_count": 3,
+    "total_count": 4,
     "+1": 0,
     "-1": 0,
     "laugh": 0,
     "hooray": 0,
     "confused": 0,
     "heart": 0,
-    "rocket": 3,
+    "rocket": 4,
     "eyes": 0
   },
   "mentions_count": 1
