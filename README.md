@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 3,659 · **Forks**: 1,293 · **Open issues**: 1,558 · **Contributors**: 500
+- **Stars**: 3,662 · **Forks**: 1,292 · **Open issues**: 1,558 · **Contributors**: 500
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 1 | 36 | 47 | 1 | 18 | 37 |
-| last60d | 2026-10-19 | 4 | 70 | 72 | 3 | 26 | 68 |
-| 90d | 2026-09-19 | 7 | 97 | 93 | 6 | 40 | 93 |
-| last180d | 2026-06-21 | 10 | 214 | 130 | 26 | 62 | 218 |
-| 360d | 2025-12-23 | 12 | 303 | 153 | 47 | 96 | 292 |
-| last720d | 2024-12-28 | 19 | 514 | 178 | 107 | 174 | 496 |
+| 30d | 2026-11-19 | 1 | 35 | 46 | 1 | 18 | 37 |
+| last60d | 2026-10-20 | 4 | 69 | 72 | 3 | 26 | 68 |
+| 90d | 2026-09-20 | 7 | 97 | 93 | 6 | 40 | 93 |
+| last180d | 2026-06-22 | 10 | 214 | 130 | 26 | 62 | 218 |
+| 360d | 2025-12-24 | 12 | 303 | 153 | 47 | 95 | 292 |
+| last720d | 2024-12-29 | 19 | 514 | 178 | 107 | 174 | 496 |
 
 ## Release assets
 
@@ -94,4 +94,4 @@ Install metadata for argo-rollouts lives in the [x-cmd/install](https://github.c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261218.yml` · 2026-12-18T05:26:23Z._
+_Snapshot: `data/card/261219.yml` · 2026-12-19T05:15:53Z._
