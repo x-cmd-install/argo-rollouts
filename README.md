@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 3,663 · **Forks**: 1,292 · **Open issues**: 1,558 · **Contributors**: 500
+- **Stars**: 3,665 · **Forks**: 1,293 · **Open issues**: 1,559 · **Contributors**: 500
 
 ## Totals (cumulative)
 
-- **Releases**: 91 · **Merged PRs**: 2247 · **Open PRs**: 218 · **Closed issues**: 1045 · **Open issues**: 513 · **Commits**: 2366
+- **Releases**: 91 · **Merged PRs**: 2247 · **Open PRs**: 219 · **Closed issues**: 1045 · **Open issues**: 514 · **Commits**: 2366
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 1 | 34 | 44 | 1 | 17 | 32 |
-| last60d | 2026-10-22 | 4 | 68 | 73 | 3 | 26 | 63 |
-| 90d | 2026-09-22 | 7 | 93 | 94 | 5 | 40 | 86 |
-| last180d | 2026-06-24 | 10 | 214 | 131 | 25 | 61 | 209 |
-| 360d | 2025-12-26 | 12 | 303 | 154 | 47 | 95 | 292 |
-| last720d | 2024-12-31 | 19 | 514 | 179 | 107 | 174 | 496 |
+| 30d | 2026-11-22 | 1 | 33 | 45 | 1 | 17 | 32 |
+| last60d | 2026-10-23 | 4 | 68 | 73 | 3 | 26 | 63 |
+| 90d | 2026-09-23 | 7 | 93 | 95 | 4 | 41 | 86 |
+| last180d | 2026-06-25 | 10 | 212 | 132 | 25 | 61 | 209 |
+| 360d | 2025-12-27 | 12 | 302 | 155 | 47 | 96 | 292 |
+| last720d | 2025-01-01 | 19 | 514 | 180 | 107 | 175 | 496 |
 
 ## Release assets
 
@@ -85,6 +85,14 @@ Lowest-scoring checks:
 | [sbom.tar.gz.pem](https://github.com/argoproj/argo-rollouts/releases/download/v1.11.0/sbom.tar.gz.pem) | 3.2 KiB | `other` |
 | [sbom.tar.gz.sig](https://github.com/argoproj/argo-rollouts/releases/download/v1.11.0/sbom.tar.gz.sig) | 96 B | `other` |
 
+## Distribution status
+
+Reported by **8** distros on [repology.org](https://repology.org/project/argo-rollouts). **1** are ✅ on the latest upstream release, **7** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Nix unstable | `1.11.0` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for argo-rollouts lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `argo-rollouts` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -94,4 +102,4 @@ Install metadata for argo-rollouts lives in the [x-cmd/install](https://github.c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T05:43:09Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T07:30:32Z._
