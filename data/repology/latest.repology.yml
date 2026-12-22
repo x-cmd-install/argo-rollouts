@@ -70,7 +70,7 @@
   visiblename: argo-rollouts
   version: 1.10.2
   origversion: null
-  status: newest
+  status: outdated
   summary: Kubernetes Progressive Delivery Controller
   maintainers:
     - sibi@psibi.in
@@ -79,7 +79,7 @@
 - repo: nix_unstable
   srcname: argo-rollouts
   visiblename: argo-rollouts
-  version: 1.10.2
+  version: 1.11.0
   origversion: null
   status: newest
   summary: Kubernetes Progressive Delivery Controller
